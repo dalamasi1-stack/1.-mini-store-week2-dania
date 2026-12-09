@@ -187,5 +187,4 @@ async function loadProducts() {
 
     }
 }
-
 loadProducts(); 
